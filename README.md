@@ -9,6 +9,8 @@ A beautiful, cinematic mobile-first love proposal website with romantic animatio
 3. Add your music file as `public/music.mp3`
 4. Run: `npm start`
 5. Open: http://localhost:3000
+6. View Demo - https://love-two-tawny.vercel.app/
+7. click play button on keyboard to play bg music 
 
 ## 📖 Full Instructions
 
